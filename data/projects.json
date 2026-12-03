@@ -42,5 +42,24 @@
     ],
     "readme": "Flexible Grid Layout",
     "generated": "2026-11-18"
+  },
+  {
+    "name": "Localization",
+    "url": "https://github.com/ArmaLv/Localization",
+    "description": "Lightweight, CSV-based localization for Unity.",
+    "tags": [
+      "localization",
+      "unity",
+      "unity-ui"
+    ],
+    "stars": 0,
+    "languages": [
+      {
+        "name": "C#",
+        "percent": 100
+      }
+    ],
+    "readme": "Localization",
+    "generated": "2026-12-03"
   }
 ]
