@@ -98,7 +98,7 @@
     Python: "#6f8f9a", JavaScript: "#c99a4b", TypeScript: "#6b86b0",
     HTML: "#c47a5a", CSS: "#8a6fa0", SCSS: "#b06f8c",
     Shell: "#8aa072", Lua: "#6f72a0", Rust: "#b58a6f",
-    Go: "#5a95a0", Java: "#a67b52", ShaderLab: "#7d8a72", HLSL: "#9aae72",
+    Go: "#5a95a0", Kotlin: "#7f52ff", Java: "#a67b52", ShaderLab: "#7d8a72", HLSL: "#9aae72",
   };
   const PALETTE = ["#e49bb0", "#8aa072", "#b8863f", "#9a7bb0"];
   const colorFor = (lang, i) => LANG_COLORS[lang] || PALETTE[i % PALETTE.length];

@@ -3,7 +3,7 @@
     "name": "Tasky",
     "url": "https://github.com/ArmaLv/Tasky",
     "page": "projects/tasky/",
-    "description": "A native Android app for the things you need to buy and the things you need to do.",
+    "description": "A native Android app for capturing the things you need to buy and the things you need to do.",
     "tags": [
       "android",
       "kotlin",
@@ -11,7 +11,12 @@
       "material-you"
     ],
     "stars": 0,
-    "languages": [],
+    "languages": [
+      {
+        "name": "Kotlin",
+        "percent": 100
+      }
+    ],
     "readme": "Lists, subtasks, priorities, due dates and reminders.",
     "generated": "2026-12-21"
   },
