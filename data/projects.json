@@ -1,5 +1,21 @@
 [
   {
+    "name": "Tasky",
+    "url": "https://github.com/ArmaLv/Tasky",
+    "page": "projects/tasky/",
+    "description": "A native Android app for the things you need to buy and the things you need to do.",
+    "tags": [
+      "android",
+      "kotlin",
+      "jetpack-compose",
+      "material-you"
+    ],
+    "stars": 0,
+    "languages": [],
+    "readme": "Lists, subtasks, priorities, due dates and reminders.",
+    "generated": "2026-12-21"
+  },
+  {
     "name": "DialogueSystem",
     "url": "https://github.com/ArmaLv/DialogueSystem",
     "description": "Unity Dialogue System for 2D project",

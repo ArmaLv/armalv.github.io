@@ -114,9 +114,11 @@
     const a = document.createElement("a");
     a.className = "plate reveal";
     a.setAttribute("data-reveal", "");
-    a.href = p.url || "#";
-    a.target = "_blank";
-    a.rel = "noopener";
+    a.href = p.page || p.url || "#";
+    if (!p.page) {
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
 
     const stars = p.stars ? `<span class="plate__stars">❀ ${p.stars}</span>` : "";
     const tags = (p.tags || [])
